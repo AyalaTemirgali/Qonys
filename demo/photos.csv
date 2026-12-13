@@ -1,0 +1,12 @@
+property_id,bucket_name,object_key,is_cover,sort_order
+a25af8de-72c7-4c87-a1ab-faf33d1ef228,property-photos,a25af8de-72c7-4c87-a1ab-faf33d1ef228/66ddc9ff-367b-4509-b84b-d8f6d39bf244.webp,t,0
+e22c703b-e1ca-4905-9759-8099766d3df0,property-photos,e22c703b-e1ca-4905-9759-8099766d3df0/8e160ce9-06d5-42e6-89fc-d39323c2a187.jpg,t,0
+5232d128-603a-4617-ae6b-640cc471fccd,property-photos,5232d128-603a-4617-ae6b-640cc471fccd/36a8d0af-62d7-4177-b579-7e6c3d55aa20.jpg,t,0
+bf4596c9-3410-4852-ab05-558c92e92b7b,property-photos,bf4596c9-3410-4852-ab05-558c92e92b7b/9165cc78-5ec0-46ea-967f-ba7051a60e94.jpg,t,0
+bf4596c9-3410-4852-ab05-558c92e92b7b,property-photos,bf4596c9-3410-4852-ab05-558c92e92b7b/5873021c-f3dd-4b80-9bbe-ff788da9a767.webp,f,1
+d8d6d7c1-6fa5-42c7-b90f-1cf4b5bea8ea,property-photos,d8d6d7c1-6fa5-42c7-b90f-1cf4b5bea8ea/52518150-bd27-4e28-b85d-33d895eefa87.webp,t,0
+d8d6d7c1-6fa5-42c7-b90f-1cf4b5bea8ea,property-photos,d8d6d7c1-6fa5-42c7-b90f-1cf4b5bea8ea/145b4895-af32-43a1-82a7-3db5ad3bdcd0.webp,f,1
+52e7d033-6229-4d55-94a0-e68ae9a562c3,property-photos,52e7d033-6229-4d55-94a0-e68ae9a562c3/26190a27-8fc2-4f28-b665-0641c6dec64c.webp,t,0
+52e7d033-6229-4d55-94a0-e68ae9a562c3,property-photos,52e7d033-6229-4d55-94a0-e68ae9a562c3/6332bb2b-d9e1-4a59-aaf1-5058386c0d8f.webp,f,1
+52e7d033-6229-4d55-94a0-e68ae9a562c3,property-photos,52e7d033-6229-4d55-94a0-e68ae9a562c3/7739a2ed-9a59-456c-afa9-b7378fcb661a.webp,f,2
+7897ac7c-1dd3-4577-a82e-ae63b0a7fdd2,property-photos,7897ac7c-1dd3-4577-a82e-ae63b0a7fdd2/9fa9eb05-92ed-42b2-b2fc-188970516d51.webp,t,0
